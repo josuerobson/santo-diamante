@@ -1,0 +1,7 @@
+node_modules
+dist
+.git
+*.log
+find_easypanel_api.js
+create_domain.js
+set_primary.js
